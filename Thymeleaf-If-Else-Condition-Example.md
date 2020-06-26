@@ -1,5 +1,6 @@
 In this example, we will discuss how to perform if-else condition in Thymeleaf with an example.
 
+In this article, we focused on if-else statement in Thymeleaf. We showcased several options to achieve this kind of conditional on the template.
 # Using Switch Case Statement
 To achieve similar to if-else condition in Thymeleaf we can use th:switch attribute. This command is equivalent to a switch structure in Java. The following example shows how to use it:
 ```html
