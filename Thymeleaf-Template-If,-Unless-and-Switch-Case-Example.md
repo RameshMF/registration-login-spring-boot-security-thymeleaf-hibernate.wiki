@@ -183,7 +183,7 @@ public class User {
 }
 ```
 Now, let's create Spring MVC controller with handler method to return Thymeleaf template like:
-```html
+```java
 package net.javaguides.springboot;
 
 import java.util.ArrayList;
